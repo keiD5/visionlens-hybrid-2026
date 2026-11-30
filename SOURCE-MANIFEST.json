@@ -1,0 +1,377 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 195,
+    "sha256": "c5d5e972004e24e09b93bf6d904a2c0cd7162de6008f91990b75a67e28ef41d7"
+  },
+  {
+    "path": "ConfigExamples/VisionLensEnvironment.example.plist",
+    "bytes": 575,
+    "sha256": "70ca145394615310fc7f917ace290ee785559c1547fd719b4053149462f97204"
+  },
+  {
+    "path": "Docs/SUBMISSION-DRAFT-EN.md",
+    "bytes": 13727,
+    "sha256": "469de42da711645529f4fa506bca5c2aeb18435f14d612da6ea510806540cd20"
+  },
+  {
+    "path": "Docs/THIRD-PARTY-NOTICES.md",
+    "bytes": 3088,
+    "sha256": "fa73119aa8e79775c7ec4ae0ca22cf0d2cc81e0d024e8576d42a719778b82bd1"
+  },
+  {
+    "path": "Docs/VERIFICATION.md",
+    "bytes": 6267,
+    "sha256": "1fd45ce104de58c523f37ccdcaf66b71088cecf218403bb533c9f3a4940b344c"
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 34523,
+    "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+  },
+  {
+    "path": "ModelTools/classes.json",
+    "bytes": 1174,
+    "sha256": "80207a7a6378fc047ab9113ef6c4d3e066af90ebd79ee982837c48130540715c"
+  },
+  {
+    "path": "ModelTools/export_general_m.py",
+    "bytes": 552,
+    "sha256": "3a22af9a41d8a74325689c0a8ff4d86028dd8edf103bd505b15fc3408d1c2a0c"
+  },
+  {
+    "path": "ModelTools/general-prompts.npz",
+    "bytes": 172726,
+    "sha256": "1a678d3641beb4ad19c54f63333923e5b90cd103d3107d115134dc7ccdb49dbc"
+  },
+  {
+    "path": "ModelTools/requirements.txt",
+    "bytes": 51,
+    "sha256": "b4d52784d55d4e48f93b3efb62b272accac8c7606c5e459cc186a742f1bc30c7"
+  },
+  {
+    "path": "ModelTools/yoloe-11m-seg.pt",
+    "bytes": 60276714,
+    "sha256": "785199b7cc75a5f4041dec15782a4b8a4105e5a34d7ffb287a0a10781724c5bd"
+  },
+  {
+    "path": "README.md",
+    "bytes": 9569,
+    "sha256": "5f8baa818b18a632866ea35fe992699f1275988515d2b77c4386352498792e57"
+  },
+  {
+    "path": "Scripts/copy-firebase-config.py",
+    "bytes": 1795,
+    "sha256": "4788a99facca1070891a2d455888245b03c616704688877fe319a0279ac9af0d"
+  },
+  {
+    "path": "Scripts/prepare-firebase-sdk.py",
+    "bytes": 1029,
+    "sha256": "06ab79f25e999e4602c4f479fc211afd912754f8e75842bb2ccc8b6c99b894f7"
+  },
+  {
+    "path": "Scripts/render-app-icon.swift",
+    "bytes": 1385,
+    "sha256": "e68f3ca999617ee3306fc6d89c1a06ba68a7da5d0ae708124b044e8880ca738c"
+  },
+  {
+    "path": "Scripts/stage-submission.py",
+    "bytes": 3420,
+    "sha256": "437c6b4deed78b1b2ca2b984dae44ccc8f9f426aede86983d1daf4800227380c"
+  },
+  {
+    "path": "Tests/AccessPolicyChecks.swift",
+    "bytes": 4448,
+    "sha256": "8413ca523b3567785451e99d54a9ae59f27cad57a6b528c2b675e8ed00ef9a71"
+  },
+  {
+    "path": "Tests/BudgetChecks.swift",
+    "bytes": 3227,
+    "sha256": "2e4567f96df830ecba06dbb500c3fed7375c0a0d7b8f2504aac7024c13f9ccc6"
+  },
+  {
+    "path": "Tests/ReviewChecks.swift",
+    "bytes": 6510,
+    "sha256": "ee1d6fee29de1b596fb759cf9f33a418f1bc4248f7313b2bac5f98af3a314a84"
+  },
+  {
+    "path": "ThirdPartyLicenses/GoogleAppMeasurement/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "path": "ThirdPartyLicenses/GoogleDataTransport/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "path": "ThirdPartyLicenses/GoogleUtilities/LICENSE",
+    "bytes": 12543,
+    "sha256": "ad6d036b9a78f0e1700d68039c06058033fea063172ce2dc68e382a24b4d1928"
+  },
+  {
+    "path": "ThirdPartyLicenses/INVENTORY.json",
+    "bytes": 3294,
+    "sha256": "afd8a7b90fe637e488c7e2a6a2d0ecd743e4ffa48dbf0724466d113aeb8be6ff"
+  },
+  {
+    "path": "ThirdPartyLicenses/abseil-cpp-binary/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "path": "ThirdPartyLicenses/app-check/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "path": "ThirdPartyLicenses/firebase-ios-sdk/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "path": "ThirdPartyLicenses/google-ads-on-device-conversion-ios-sdk/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "path": "ThirdPartyLicenses/grpc-binary/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "path": "ThirdPartyLicenses/gtm-session-fetcher/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "path": "ThirdPartyLicenses/interop-ios-for-google-sdks/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "path": "ThirdPartyLicenses/leveldb/LICENSE",
+    "bytes": 1484,
+    "sha256": "ccc19f1da0798ed666609b65a5b44dd8b3abe6fc08b9c0592eb76e82e174db19"
+  },
+  {
+    "path": "ThirdPartyLicenses/nanopb/LICENSE.txt",
+    "bytes": 898,
+    "sha256": "e2f2fc8fe3faa7dcb09dbe995db48c6ec5c1f72705db915101e4a83fed44f66d"
+  },
+  {
+    "path": "ThirdPartyLicenses/promises/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "path": "VisionLens.xcodeproj/project.pbxproj",
+    "bytes": 16960,
+    "sha256": "1b351af7e58d327a794325ddf4205d0dd5568e6f9e6ade7fb210330e41506358"
+  },
+  {
+    "path": "VisionLens.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+    "bytes": 3774,
+    "sha256": "23f474c8d6556f3aeadd50d29ab398205d7dcc4f9baffe75ffcad786885a1c26"
+  },
+  {
+    "path": "VisionLens.xcodeproj/xcshareddata/xcschemes/VisionLens.xcscheme",
+    "bytes": 2204,
+    "sha256": "4d9352d85e3fa0db5c09cd0fc7a59fe8f67fe86ecab2d1121d1da8942ff61005"
+  },
+  {
+    "path": "VisionLens/AIConfiguration.swift",
+    "bytes": 4497,
+    "sha256": "c0b99e98ac6b0cffa92d8a33e2013fc4c976bebc23e12c796ce53de73d7e6d0d"
+  },
+  {
+    "path": "VisionLens/AIService.swift",
+    "bytes": 7446,
+    "sha256": "360b37993f541abee3cce01734f716fab7a269c1e6c5fcccecc8e54b2ddf9b11"
+  },
+  {
+    "path": "VisionLens/AnalysisFailure.swift",
+    "bytes": 3144,
+    "sha256": "8504888021a56323ca5976759a6e89438966f731d7c647d14e9136340e355a26"
+  },
+  {
+    "path": "VisionLens/AnalysisOrigin.swift",
+    "bytes": 503,
+    "sha256": "952ef7ccfbde8cf2e03c7ff87b33eecafe8f6aa0fa349a772f795e3e068fed65"
+  },
+  {
+    "path": "VisionLens/AnalysisResultCard.swift",
+    "bytes": 1605,
+    "sha256": "040574fc5da5d69b2f76a12844ec3d17427a1add78a9f0bd63c46bb707439e8d"
+  },
+  {
+    "path": "VisionLens/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "bytes": 35458,
+    "sha256": "f1e4d6bc02ff26ff11ba1c4182906592f1b07d9be5d5c6ac5bc26b83d17c8077"
+  },
+  {
+    "path": "VisionLens/Assets.xcassets/AppIcon.appiconset/Contents.json",
+    "bytes": 202,
+    "sha256": "9239900ca4c37dc860feb154216409f05d906e26f2d79550e1e8e8b8db6324c7"
+  },
+  {
+    "path": "VisionLens/Assets.xcassets/Contents.json",
+    "bytes": 59,
+    "sha256": "a3393322cd7b4c1e0aa93bebe09abaa91ad891290d1225b0b5d10b5c6f216025"
+  },
+  {
+    "path": "VisionLens/Assets.xcassets/LaunchBackground.colorset/Contents.json",
+    "bytes": 316,
+    "sha256": "846021143385da1f997c6e804c9edc70da1ee829936e85d864d50909dfb83038"
+  },
+  {
+    "path": "VisionLens/CameraViewController.swift",
+    "bytes": 18787,
+    "sha256": "d3a17dfcc96e386829358e5fef8dab3b8c03d4d71d49b4dada3027740b94d83f"
+  },
+  {
+    "path": "VisionLens/CloudAssessment.swift",
+    "bytes": 795,
+    "sha256": "f183f7d317df5fe6e5075387ea4c69d5c19070a28189e9cb685407ab17163da2"
+  },
+  {
+    "path": "VisionLens/FrozenFrame.swift",
+    "bytes": 1780,
+    "sha256": "1d4bb83d748efdc4c07514a3b1b03ee2f6ac872317c7a0d78e9fc6a2b2fb19b8"
+  },
+  {
+    "path": "VisionLens/ImageRequestBudget.swift",
+    "bytes": 622,
+    "sha256": "19e41ffeb3f5c8fdd1201ec918cf5d0402d812904196acf3d3c0f65dc7ef6987"
+  },
+  {
+    "path": "VisionLens/Info.plist",
+    "bytes": 1052,
+    "sha256": "2ce82518c5fbf6059a3e47bb9cc9633609ec65008d41b4e561ee42ea6a7fab57"
+  },
+  {
+    "path": "VisionLens/L10n.swift",
+    "bytes": 287,
+    "sha256": "56e07e0f2c832c30635dc9065ee3d87c00af80b49ca32b3c3c9afe9828547fe0"
+  },
+  {
+    "path": "VisionLens/MockOnlineReanalysis.swift",
+    "bytes": 458,
+    "sha256": "15d3d510f0f3a4144efcef81dcbe76d22771f29baa4f4275110b02a40f9cf97e"
+  },
+  {
+    "path": "VisionLens/OnlineCheckResult.swift",
+    "bytes": 217,
+    "sha256": "fe63717a021048dc12467bdb0a7f8fddeeba15e95903654717da278724e6753e"
+  },
+  {
+    "path": "VisionLens/OnlineReanalysisView.swift",
+    "bytes": 13895,
+    "sha256": "49fc8c7cd1fb78afcb0222eec72d7288242381898e255e534d69f3dad9809404"
+  },
+  {
+    "path": "VisionLens/PrivacyInfo.xcprivacy",
+    "bytes": 461,
+    "sha256": "dc8d7e1f9a7da7f3381f30746b59206ee62ce225b69fe3bcbb66234f8459be35"
+  },
+  {
+    "path": "VisionLens/ReanalysisTarget.swift",
+    "bytes": 76,
+    "sha256": "93a8dcab3c3217cc2cb7abc3b7dc06379e11a35d9f649339e1a077b219c374b7"
+  },
+  {
+    "path": "VisionLens/ReviewPurpose.swift",
+    "bytes": 257,
+    "sha256": "9ac45ceb16411bd2d49c2c6d05e81b3b477a69fab376f7b65edfb7730f2573e6"
+  },
+  {
+    "path": "VisionLens/SceneSummarySelection.swift",
+    "bytes": 230,
+    "sha256": "4f019d67f7b4c38eaf8888fca9fa00b2f5147aba27db16789e004c58f4387d28"
+  },
+  {
+    "path": "VisionLens/SnapshotDetection.swift",
+    "bytes": 227,
+    "sha256": "053e482ea9dcebf9046ba8a0525c21781e22cf171c9b3b3cfaf4ad892a14562f"
+  },
+  {
+    "path": "VisionLens/SnapshotFixture.swift",
+    "bytes": 2433,
+    "sha256": "17bf2ca49e1fe66f7fb1737c23c821af8822c0f21a2b58f35b24a529d5bb5ed4"
+  },
+  {
+    "path": "VisionLens/StationeryDetector-v031.backup.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+    "bytes": 166889,
+    "sha256": "a8e1f9cac5f932d64bb8721330f282fc99d04dd3d2076535dfbbaa04c5bb499c"
+  },
+  {
+    "path": "VisionLens/StationeryDetector-v031.backup.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+    "bytes": 18899168,
+    "sha256": "8b494699548eda0c402db57fc424136b47ba14705f514878d420ccd4eb387949"
+  },
+  {
+    "path": "VisionLens/StationeryDetector-v031.backup.mlpackage/Manifest.json",
+    "bytes": 617,
+    "sha256": "07ef34825005d85ed74aa0f71d5f6456ecdb4c6dff8a100103a3eb36edbd1f5c"
+  },
+  {
+    "path": "VisionLens/StationeryDetector.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+    "bytes": 211472,
+    "sha256": "22f5a16f2bb47d131c6c987caa3e5b86b4de46b022af47dce44348fd37dd884e"
+  },
+  {
+    "path": "VisionLens/StationeryDetector.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+    "bytes": 40263904,
+    "sha256": "fd87139ad0288d3a119ed684d091faeaadb65bffa78da97b072c03de25a6379c"
+  },
+  {
+    "path": "VisionLens/StationeryDetector.mlpackage/Manifest.json",
+    "bytes": 617,
+    "sha256": "f3a33040b36f43538e684ec3c3a0a67fff8d4787b299622efa5c363db43de0db"
+  },
+  {
+    "path": "VisionLens/SummaryInput.swift",
+    "bytes": 1830,
+    "sha256": "e4d5db5c6cbee57f08d9ddfb87be617a18432e67899826247e3108e6f25b07f6"
+  },
+  {
+    "path": "VisionLens/VisionLens.entitlements",
+    "bytes": 283,
+    "sha256": "ed464295880ba5a788d12e2248ba1cbd3d9592dd817de1fdeef5d2746e3711a9"
+  },
+  {
+    "path": "VisionLens/VisionLensApp.swift",
+    "bytes": 409,
+    "sha256": "537ffab2f256b8e4a223edc8037c363b34df5eea15af7a6dd4356c3c4fa632c9"
+  },
+  {
+    "path": "VisionLens/VisionLensAttestFactory.swift",
+    "bytes": 232,
+    "sha256": "ba9c42fd83b4c644f269691301d0202fa659fa9b0557d94e6031d7333ba21223"
+  },
+  {
+    "path": "VisionLens/en.lproj/InfoPlist.strings",
+    "bytes": 156,
+    "sha256": "a0ef86f765f55d5d6c0ba7152ca7e920b6333aa528ffcc0b17f102084592e7c6"
+  },
+  {
+    "path": "VisionLens/en.lproj/Localizable.strings",
+    "bytes": 7512,
+    "sha256": "80d0033aa7caeead345b04b8380ef2af02ffbf084fb0b7751486c1a444642648"
+  },
+  {
+    "path": "VisionLens/ko.lproj/InfoPlist.strings",
+    "bytes": 185,
+    "sha256": "c6eb0c174d98d4a74179be59d4027e5367ff7df993923d0ebef91ad0117b1cb8"
+  },
+  {
+    "path": "VisionLens/ko.lproj/Localizable.strings",
+    "bytes": 8660,
+    "sha256": "dc0d1743d933e65514e8eec5ca582aea56cbb2b76dedd30e2a89c1c8bffde3ee"
+  },
+  {
+    "path": "VisionLensUITests/ReviewFlowTests.swift",
+    "bytes": 8080,
+    "sha256": "b8081e60b55742c5bc7f4774c3f5f9cd3f153b3206b22bce93e2b5dc82531495"
+  }
+]

@@ -1,0 +1,35 @@
+# Verification — November 30, 2026
+
+Contest candidate. App Store release is outside this preparation scope. A working project for judges remains required; no particular distribution service is presumed mandatory.
+
+## Current candidate 0.5.0(8)
+
+Build 8 changes resource packaging and the build number only. Its Swift implementation, UI, camera and local model are byte-identical to the verified build-7 source. The signed Release build passed, with production App Attest and the filming policy retaining four total allowances. Sixteen bundled license/notice files match their source bytes, including the app license and all thirteen pinned dependency license texts. Build 7 lacked these bundled texts; this packaging gap is now fixed. This does not by itself clear the terms of any external distribution service.
+
+The unchanged implementation previously passed 29 offline checks (16 review/response, six budget/error, seven access-policy) and nine synthetic UI scenarios on each of two simulator sizes. Fifteen fresh captures per size were reviewed. Synthetic frames cannot invoke real AI; synthetic clocks are not physical expiry evidence. No recognition, timing or accessibility result is inferred from these fixtures.
+
+Development configuration remains limited to three requests. The approved filming profile preserves the same counter with four total allowances. A separate judging policy is approved through 2026-12-16T22:00:00Z without the trial limit, within free-service availability. Invalid configuration, unapproved models and expiry fail closed for cloud use while leaving local functions available.
+
+## Physical observations by build
+
+- Build 4: the owner reported a stable pencil box/name and supplied an on-device result screen showing “Center: possibly pencil”. The unchanged Release path awaits a Firebase AI Logic system-only session, validates returned candidate IDs and formats the text. It describes candidate names/positions; it does not identify the photo again. This is manual UI runtime evidence, not a raw model/API trace.
+- The owner confirmed boxes/names and the on-device summary with airplane mode enabled and Wi-Fi off, clarifying Wi-Fi was restored afterward. This is not an offline cold-start, network capture or sustained-use measurement.
+- Device Hub View Screen conflicted with camera access. After it stopped, the owner reported live video, boxes and names. Black frames during screen interaction are not detector accuracy evidence.
+- Build 5: a supplied real online-result screenshot identifies a cropped pencil and its visible details. The owner reported changing local names for a car key, followed by an online car-key identification; a blank Post-it received other local names (“book/notebook”, preserving the owner's wording), followed by an online sticky-note-pad identification. Exact raw labels/responses for the last two were not collected. These are individual manual comparisons, not a benchmark.
+- The three-object trial is complete. A later minimal preferences read found three used allowances. No photo data was read and the temporary copy was removed. This does not measure total HTTP traffic or cloud billing.
+- Build 7: wireless installation and an exact-bundle version query passed. In response to the live pencil/one-of-four allowance/close-and-return check, the owner replied that it works. This is an owner-reported flow check, without measured duration. A subsequent build-8 counter read found all four allowances used. The outcome of the last reservation (success, failure or cancellation) awaits owner clarification; no additional request is authorized.
+- Build 8: wireless installation, exact version readback and English-language launch passed. A minimal preferences read found four used allowances and zero remaining. The temporary copy was removed and no photo data was read. These tools made no image request. Live UI and filmed result remain separate observations; earlier object results retain their original build numbers.
+
+## Configuration, provenance and publication
+
+App Check was ENFORCED and no billing account was linked before/after the original successful online trial. A later two-GET preflight also confirmed those states. Combined with the Firebase-only cloud path and App Attest factory, success supports acceptance through the protected request path. Raw tokens, provider responses/model identifiers and usage counters were not collected. The next management follow-up awaits the actual filming analysis.
+
+The Core ML package matches the retained exporter output, and the checkpoint matches the official Ultralytics v8.4.0 asset by SHA-256. Thirteen pinned package-root license copies match their checkouts. Their notices and model reproduction materials are retained. Third-party ownership is not claimed.
+
+The owner approved the full-source AGPL-3.0-only route. Private SDK configuration, signing profiles, build logs and personal images are excluded from the review copy. A prior camera-only Release build of that source passed without private configuration. Review copy v6 contains 75 allowlisted files and passed a camera-only Release build, manifest hashes, private-data/configuration exclusions, Release fixture exclusion and byte-for-byte bundled notice checks. Application Swift files are unchanged from build 7. A camera-only source build is not presented as working full-feature judging access.
+
+An earlier private Apple app record and local distribution-signed build were prepared with authorization. No build upload, tester invitation, App Store review/release, source/video publication or Devpost submission has occurred. Working judging access is a separate unfinished requirement. TestFlight is an option, not a contest requirement; its service-license compatibility remains unresolved for that option.
+
+## Remaining evidence
+
+A real English video under three minutes, final-candidate physical filming, working judging access, final source/video publication and submission remain pending. Offline cold start, 15-minute sustained use, repeated recognition/stability, towel/pencil-holder checks, a complete VoiceOver task audit and raw model/usage measurements are unverified. The application keeps its dark appearance; a full light-mode audit is not claimed.

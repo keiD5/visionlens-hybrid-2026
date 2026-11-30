@@ -1,0 +1,3 @@
+ultralytics==8.4.215
+coremltools==9.0
+torch==2.7.0

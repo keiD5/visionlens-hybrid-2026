@@ -1,0 +1,14 @@
+.DS_Store
+DerivedData/
+Evidence-*/
+.private/
+GoogleService-Info.plist
+VisionLensEnvironment.plist
+*.xcuserstate
+xcuserdata/
+*.ipa
+*.xcarchive
+firebase-debug.log
+.build/
+SubmissionDraft*/
+Builds/

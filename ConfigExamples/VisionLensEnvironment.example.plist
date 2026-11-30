@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ApprovedProjectID</key>
+	<string></string>
+	<key>CloudAccessMode</key>
+	<string>trial</string>
+	<key>CloudImageRequestsApproved</key>
+	<false/>
+	<key>ConnectionApproved</key>
+	<false/>
+	<key>GeminiModel</key>
+	<string></string>
+	<key>JudgingAccessApproved</key>
+	<false/>
+	<key>JudgingAccessExpiresAt</key>
+	<string></string>
+	<key>MaximumImageRequests</key>
+	<integer>0</integer>
+</dict>
+</plist>

@@ -1,0 +1,106 @@
+[
+  {
+    "package": "abseil-cpp-binary",
+    "version": "1.2024072200.0",
+    "license": "Apache-2.0",
+    "copyMatchesPinnedCheckout": true,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "additionalRootNotices": []
+  },
+  {
+    "package": "app-check",
+    "version": "11.3.2",
+    "license": "Apache-2.0",
+    "copyMatchesPinnedCheckout": true,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "additionalRootNotices": []
+  },
+  {
+    "package": "firebase-ios-sdk",
+    "version": "12.13.0",
+    "license": "Apache-2.0",
+    "copyMatchesPinnedCheckout": true,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "additionalRootNotices": []
+  },
+  {
+    "package": "google-ads-on-device-conversion-ios-sdk",
+    "version": "3.5.0",
+    "license": "Apache-2.0",
+    "copyMatchesPinnedCheckout": true,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "additionalRootNotices": []
+  },
+  {
+    "package": "googleappmeasurement",
+    "version": "12.13.0",
+    "license": "Apache-2.0",
+    "copyMatchesPinnedCheckout": true,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "additionalRootNotices": []
+  },
+  {
+    "package": "googledatatransport",
+    "version": "10.1.1",
+    "license": "Apache-2.0",
+    "copyMatchesPinnedCheckout": true,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "additionalRootNotices": []
+  },
+  {
+    "package": "googleutilities",
+    "version": "8.1.5",
+    "license": "Apache-2.0",
+    "copyMatchesPinnedCheckout": true,
+    "sha256": "ad6d036b9a78f0e1700d68039c06058033fea063172ce2dc68e382a24b4d1928",
+    "additionalRootNotices": []
+  },
+  {
+    "package": "grpc-binary",
+    "version": "1.69.1",
+    "license": "Apache-2.0",
+    "copyMatchesPinnedCheckout": true,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "additionalRootNotices": []
+  },
+  {
+    "package": "gtm-session-fetcher",
+    "version": "5.3.1",
+    "license": "Apache-2.0",
+    "copyMatchesPinnedCheckout": true,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "additionalRootNotices": []
+  },
+  {
+    "package": "interop-ios-for-google-sdks",
+    "version": "101.0.0",
+    "license": "Apache-2.0",
+    "copyMatchesPinnedCheckout": true,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "additionalRootNotices": []
+  },
+  {
+    "package": "leveldb",
+    "version": "1.22.5",
+    "license": "BSD-3-Clause (text inspected)",
+    "copyMatchesPinnedCheckout": true,
+    "sha256": "ccc19f1da0798ed666609b65a5b44dd8b3abe6fc08b9c0592eb76e82e174db19",
+    "additionalRootNotices": []
+  },
+  {
+    "package": "nanopb",
+    "version": "2.30910.1",
+    "license": "Zlib",
+    "copyMatchesPinnedCheckout": true,
+    "sha256": "e2f2fc8fe3faa7dcb09dbe995db48c6ec5c1f72705db915101e4a83fed44f66d",
+    "additionalRootNotices": []
+  },
+  {
+    "package": "promises",
+    "version": "2.4.1",
+    "license": "Apache-2.0",
+    "copyMatchesPinnedCheckout": true,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "additionalRootNotices": []
+  }
+]
