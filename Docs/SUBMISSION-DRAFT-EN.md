@@ -1,6 +1,6 @@
-# VisionLens — draft submission text and demonstration
+# VisionLens — submission notes and testing
 
-Private draft. Publish only after runtime, rights, and judging-access gates pass.
+Public source-review notes. The Devpost entry remains a draft; video publication and final submission are pending.
 
 ## Description
 
@@ -10,11 +10,11 @@ Fixed-category local detectors are fast, but can miss an object or give it the w
 
 Firebase AI Logic calls Apple Foundation Models with the detector's candidate text for a short spatial overview. Validated IDs keep the description grounded in existing candidates. A separate, fresh Firebase session calls Gemini only for a confirmed image. App Check uses App Attest before Firebase initialization.
 
-Retained work: the existing camera, Core ML model/category set, and single-frame prototype. Added: real Firebase sessions, App Check test environment, bilingual review, structured output validation, explicit send gates, cancellation/background handling, and reproducible tests. AI coding assistants were used. Third-party components and pre-existing work must be disclosed.
+The owner gives October 25, 2026 as the development start date. VisionLens is entered as an existing project. The retained baseline includes the camera pipeline, bundled Core ML detector and category set, local boxes, and an early single-frame review prototype. Work on November 23–30 adds real Firebase AI Logic sessions for Apple Foundation Models and Gemini, App Check, validated output handling, explicit one-image send/cancel gates, English/Korean review screens, review-state recovery, reproducible checks, and an opt-in source-review Debug profile. AI coding assistants were used. Third-party model/software ownership is not claimed.
 
 Application source license: AGPL-3.0-only, with third-party licenses and notices retained. The source and model reproduction materials follow this full-source route.
 
-## Evidence to fill with observed facts
+## Recorded evidence
 
 - Physical candidate: 0.5.0(4), paired iPhone 18 Pro Max / iOS 27.2.1. The owner confirmed a pencil box and a stable pencil label. The owner also confirmed boxes/names and the on-device description with airplane mode enabled and Wi-Fi off; Wi-Fi was restored afterward. Repeated and sustained-use checks remain pending.
 - Apple Foundation Models through Firebase: user-provided physical result screen shows ‘Center: possibly pencil’. The Release code awaits the system-only Firebase session and validates candidate IDs before rendering. This is manual UI runtime evidence, not a raw model/API trace or proof of image re-identification.
@@ -39,7 +39,7 @@ Source: https://firebasehybridaihackathon.devpost.com/rules. The Devpost invitat
 
 Do not replace any of these with a simulator fixture or mock.
 
-## Video storyboard — 2 minutes 40 seconds
+## Earlier physical-filming plan — not the selected video
 
 | Time | Real footage | English narration |
 |---|---|---|
@@ -52,7 +52,7 @@ Do not replace any of these with a simulator fixture or mock.
 
 Record working features only. Source publication is complete. YouTube publication and contest submission remain separate final actions.
 
-## Spoken English draft — target 2 minutes 30 seconds
+## Earlier spoken draft — not the selected video
 
 “VisionLens helps identify everyday objects without a constant internet connection.
 
@@ -70,13 +70,13 @@ After the check, I return to a new camera frame. The app prevents an accidental 
 
 VisionLens makes local detection useful, makes its limits visible, and leaves the decision to ask online AI with the user.”
 
-## Local filming and remaining gates
+## Selected demonstration and remaining gates
 
-Use the actual English app UI on a supported iPhone. Record real functions and real ordinary objects; synthetic UI fixtures are verification material and must remain clearly labeled whenever shown.
+The selected local candidate is a reviewed 120-second video with English onscreen text. It records actual Simulator review interactions and bundled Core ML inference on a labeled AI-generated photograph. Both AI actions are disabled in that walkthrough, and part of the recorded interaction is slowed for readability. The video separates earlier owner-reported physical checks from the generated-input walkthrough. It contains no newly recorded physical-camera, Gemini or Foundation Models response. Its extra generated-input harness/image files are not included in this published checkout.
 
 Do not use Device Hub View Screen for live-camera filming because it conflicts with sensor access. Plan direct iPhone screen recording instead. The original three-object cloud trial is complete. One additional ordinary-object image was approved for filming. The subsequent device read found all four allowances used; the last result is awaiting owner confirmation. Preserve the counter and do not send another image or retry a dispatched failure without a new bounded approval. Device Hub View Screen must stay off.
 
-Prepare a 2:30–2:40 cut with English narration/subtitles. No footage has been recorded or published by this work. Review the final clip, licensed file list and functioning judging build before public upload or submission.
+Public YouTube publication and final Devpost submission remain pending. The older filming storyboard and spoken draft above are retained as plans, not descriptions of footage in the selected video. Another-account source installation/runtime remains unverified. No new real-image request or external test-build distribution has been performed for this video.
 
 ## Submission fields — editable draft
 
@@ -110,7 +110,7 @@ Hybrid AI needs a clear handoff that people can understand: what the local detec
 
 **Next steps**
 
-Measure repeated recognition and label stability under varied distance and lighting, complete sustained-use and accessibility checks, and evaluate category coverage before changing the detector. Complete the real English demonstration and functioning judging access before submission; the licensed source is publicly available.
+Measure repeated recognition and label stability under varied distance and lighting, complete sustained-use and accessibility checks, and evaluate category coverage before changing the detector. Publish the reviewed, disclosed English video and complete the entry. The licensed source is publicly available; another-account source installation/runtime remains unverified.
 
 **Built with:** Swift, UIKit, SwiftUI, AVFoundation, Vision, Core ML, Ultralytics YOLOe, Firebase AI Logic, Apple Foundation Models, Gemini, Firebase App Check, App Attest, Xcode, XCTest.
 

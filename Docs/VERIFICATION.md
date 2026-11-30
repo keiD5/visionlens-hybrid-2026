@@ -32,7 +32,11 @@ An earlier private Apple app record and local distribution-signed build were pre
 
 ## Remaining evidence
 
-A real English video under three minutes, final-candidate physical filming, independent source-review runtime, final video publication and submission remain pending. Offline cold start, 15-minute sustained use, repeated recognition/stability, towel/pencil-holder checks, a complete VoiceOver task audit and raw model/usage measurements are unverified. The application keeps its dark appearance; a full light-mode audit is not claimed.
+A reviewed 120-second English video candidate records actual Simulator interactions and bundled Core ML inference on a labeled AI-generated photograph. Both AI actions are disabled in that walkthrough. Earlier owner-reported physical observations are separated from it; new physical-camera, Gemini and Foundation Models response footage is not included. The extra generated-input Simulator harness/image files are not part of this published source checkout. Video publication and final Devpost submission remain pending.
+
+Independent source-review runtime, fresh physical-camera filming, offline cold start, 15-minute sustained use, repeated recognition/stability, towel/pencil-holder checks, a complete VoiceOver task audit and raw model/usage measurements are unverified. The application keeps its dark appearance; a full light-mode audit is not claimed.
+
+The owner-confirmed project start date is October 25, 2026, so the entry is classified as Existing. The retained baseline and November 23–30 integration work are disclosed in README and the submission notes. This date is owner-provided, not independently reconstructed from source history.
 
 ## Optional source-review build
 
