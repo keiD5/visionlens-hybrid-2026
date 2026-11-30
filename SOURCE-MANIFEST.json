@@ -6,13 +6,13 @@
   },
   {
     "path": "ConfigExamples/VisionLensEnvironment.example.plist",
-    "bytes": 575,
-    "sha256": "70ca145394615310fc7f917ace290ee785559c1547fd719b4053149462f97204"
+    "bytes": 618,
+    "sha256": "ba08c84602c70c07b2c1c2c8f4349d5227e613ceac3a85801be136b712aceb94"
   },
   {
     "path": "Docs/SUBMISSION-DRAFT-EN.md",
-    "bytes": 13847,
-    "sha256": "fd203f841a2ca03ac5242c212668dcf1d612c469732fab7d5dfdee6d51f6fc36"
+    "bytes": 14087,
+    "sha256": "dcbbc11c5a99af596b6f6cf84aa2e4d0a5583c31d2414b6eefab32282c5d7c53"
   },
   {
     "path": "Docs/THIRD-PARTY-NOTICES.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "Docs/VERIFICATION.md",
-    "bytes": 6552,
-    "sha256": "31b3dcf3bdb8890a00b509670293063eab868a30bd3f0be2f0430cae4072aef9"
+    "bytes": 7920,
+    "sha256": "e0c8d068788b801d848ae9e5a2ed3bff854266844420b46fabaf20f8a87ea25c"
   },
   {
     "path": "LICENSE",
@@ -56,13 +56,13 @@
   },
   {
     "path": "README.md",
-    "bytes": 9658,
-    "sha256": "02465de8679147debf7a4d1242a5fd16a85404b0510b88905efc8baeb85c1c3b"
+    "bytes": 13815,
+    "sha256": "859ddf151f3434c0ff0750a36be7222afc1606f74067d61f9015fa3617519423"
   },
   {
     "path": "Scripts/copy-firebase-config.py",
-    "bytes": 1795,
-    "sha256": "4788a99facca1070891a2d455888245b03c616704688877fe319a0279ac9af0d"
+    "bytes": 2609,
+    "sha256": "8dba47a000349f738c792debf8e7edfc68d14a8d31e024340023e1f60eaaf05e"
   },
   {
     "path": "Scripts/prepare-firebase-sdk.py",
@@ -88,6 +88,11 @@
     "path": "Tests/BudgetChecks.swift",
     "bytes": 3227,
     "sha256": "2e4567f96df830ecba06dbb500c3fed7375c0a0d7b8f2504aac7024c13f9ccc6"
+  },
+  {
+    "path": "Tests/BuildProfileChecks.py",
+    "bytes": 4425,
+    "sha256": "658dc67fb24d7a4fef0eb786b4f2644410d63ab00988fae5eccf2a3332d695a2"
   },
   {
     "path": "Tests/ReviewChecks.swift",
@@ -166,8 +171,8 @@
   },
   {
     "path": "VisionLens.xcodeproj/project.pbxproj",
-    "bytes": 16960,
-    "sha256": "1b351af7e58d327a794325ddf4205d0dd5568e6f9e6ade7fb210330e41506358"
+    "bytes": 17093,
+    "sha256": "7ae95e1addc1aea795902f1d606ced9e11d2d17edc917c238c0f2d731bbff085"
   },
   {
     "path": "VisionLens.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
@@ -346,8 +351,8 @@
   },
   {
     "path": "VisionLens/VisionLensAttestFactory.swift",
-    "bytes": 232,
-    "sha256": "ba9c42fd83b4c644f269691301d0202fa659fa9b0557d94e6031d7333ba21223"
+    "bytes": 459,
+    "sha256": "7284ecf8a1f8771c47d7598f2ea7209d224adabc2d621b994c621177374c99ec"
   },
   {
     "path": "VisionLens/en.lproj/InfoPlist.strings",

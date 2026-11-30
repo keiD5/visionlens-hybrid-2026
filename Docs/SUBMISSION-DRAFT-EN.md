@@ -114,13 +114,13 @@ Measure repeated recognition and label stability under varied distance and light
 
 **Built with:** Swift, UIKit, SwiftUI, AVFoundation, Vision, Core ML, Ultralytics YOLOe, Firebase AI Logic, Apple Foundation Models, Gemini, Firebase App Check, App Attest, Xcode, XCTest.
 
-## Testing instructions — access gate still open
+## Testing instructions — source-review route
 
-This is a preparation draft. A verified working demo or test-build access link and final candidate version must replace the pending access information before submission. App Store launch and TestFlight are not mandatory contest steps. The free-tier judging policy through December 17, 2026 at 07:00 KST is approved and prepared; the original trial is complete and the separate single filming allowance is not judging access. A source build with AI configuration disabled is not presented as working full-feature judging access. Do not include service keys or private configuration in these instructions.
+Source-based testing instructions are available in the [public repository](https://github.com/keiD5/visionlens-hybrid-2026#source-review-without-app-store-distribution). The optional Debug source-review route compiles and requires the reviewer's own private Firebase setup. A hosted or preinstalled test build is not supplied, and another-account installation remains unverified. App Store launch and TestFlight are not mandatory contest steps. The free-tier judging policy through December 17, 2026 at 07:00 KST is approved and prepared; the original trial is complete and the separate single filming allowance is not judging access. A source build with AI configuration disabled is not presented as working full-feature judging access. Do not include service keys or private configuration in these instructions.
 
 Requirements: a supported physical iPhone with Apple Foundation Models available, Apple Intelligence enabled and the on-device model ready. Local camera detection supports iOS 16+, but the on-device generative feature requires iOS 26+ and supported hardware. Use the English app UI and ordinary objects without confidential text or personal information.
 
-1. Install from the final test-build link and open VisionLens. Allow camera access. Confirm a live preview; keep Device Hub screen interaction stopped.
+1. Follow the public README source-review setup, install your signed build and open VisionLens. Allow camera access. Confirm a live preview; keep Device Hub screen interaction stopped.
 2. Place a pencil on a plain surface. Observe a box and candidate name. Enable airplane mode and turn Wi-Fi off; verify local boxes still update.
 3. Tap **Describe**. Review the frozen frame, then tap **Summarize on iPhone**. The resulting **On-device summary** describes local candidate names and positions. It does not verify the names from the photograph.
 4. Tap **New camera frame** or **Close** and verify that the live camera resumes. Restore the network connection.

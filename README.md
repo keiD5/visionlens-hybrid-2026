@@ -10,7 +10,7 @@ VisionLens keeps the camera useful offline. A bundled detector draws boxes and c
 - Description: local candidate text → a system-only Firebase AI Logic session → Apple Foundation Models. Validated candidate IDs produce a short spatial overview. The model receives no image.
 - Online check: explicit send → a fresh cloud-only Firebase AI Logic session → Gemini. The previewed image is encoded once. Its result stays separate from live local boxes.
 
-No automatic cloud fallback, continuous uploads, or camera photo saving is implemented. Firebase initializes lazily. App Attest is set before Firebase. Physical recognition observations belong to builds 4 and 5; build 6 installation/launch was confirmed separately, and the owner confirmed the build-7 camera/allowance/return flow. Build 8 adds bundled license notices; its Swift implementation is unchanged. Candidate 0.5.0(8) adds an approved filming profile with one additional allowance (four total, preserving the existing consumed count) and a separate judging profile available until December 17, 2026 at 07:00 KST. Judging access uses provider free-tier limits without the development trial count. New requests are blocked at expiry; local detection and on-device summaries retain their setup. The public example remains disabled. A local allowance is not a server quota or monetary cap. See Docs/VERIFICATION.md for current runtime evidence and remaining checks.
+No automatic cloud fallback, continuous uploads, or camera photo saving is implemented. Firebase initializes lazily. App Attest is set before Firebase. Physical recognition observations belong to builds 4 and 5; build 6 installation/launch was confirmed separately, and the owner confirmed the build-7 camera/allowance/return flow. Build 8 adds bundled license notices. Subsequent source changes add the opt-in source-review Debug provider/build guards; normal Release keeps App Attest. Candidate 0.5.0(8) adds an approved filming profile with one additional allowance (four total, preserving the existing consumed count) and a separate judging profile available until December 17, 2026 at 07:00 KST. Judging access uses provider free-tier limits without the development trial count. New requests are blocked at expiry; local detection and on-device summaries retain their setup. The public example remains disabled. A local allowance is not a server quota or monetary cap. See Docs/VERIFICATION.md for current runtime evidence and remaining checks.
 
 ## Build
 
@@ -37,6 +37,41 @@ An approved test Firebase environment needs matching app registration and App Ch
 The default VISIONLENS_BUILD_PROFILE is development. For the approved private filming build, use VISIONLENS_BUILD_PROFILE=filming and .private/FilmingEnvironment.plist; for judging, use VISIONLENS_BUILD_PROFILE=judging and .private/JudgingEnvironment.plist. Both reuse the existing private SDK file. Unknown/missing profiles fail instead of silently selecting another environment. Judging requires explicit approval, the approved free-tier model and a valid deadline no later than 2026-12-16T22:00:00Z. These profiles prepare local builds; they do not upload or distribute an app.
 
 For wireless camera checks, keep Device Hub's View Screen interaction stopped. Apple documents that camera and microphone access is unavailable while interacting with a physical device in Device Hub. After stopping it, the owner confirmed live video, boxes and names on the phone. Use the phone itself for camera checks while retaining wireless Xcode pairing. See [Apple's Device Hub camera-access guidance](https://developer.apple.com/documentation/xcode/interacting-with-your-app-in-device-hub).
+
+## Source review without App Store distribution
+
+A reviewer can reproduce the project from this repository. The optional `source-review` Debug profile avoids requesting the production App Attest entitlement and uses Firebase's official App Check debug provider. It requires the reviewer's own private test configuration and a registered debug token. This is a source-development route, not a hosted demo or a preinstalled test-build link. Another-account installation has not been independently verified.
+
+Use a supported physical iPhone with Apple Intelligence and the system model ready. A free Apple Account Personal Team can be used for ordinary device development, subject to [Apple's provisioning limits](https://developer.apple.com/help/account/basics/about-your-developer-account/), including seven-day profile expiry and rebuilding/reinstalling afterward. This profile requests no production App Attest capability. The normal Debug and Release builds keep App Attest.
+
+1. Resolve and prepare the pinned SDK as shown above. Select your own Apple team and a unique bundle ID.
+2. In a nonproduction Firebase project you control, register that same bundle ID, enable Firebase AI Logic, and configure App Check. Keep the project on Spark without linking billing. Download your own `GoogleService-Info.plist` into `.private/`; do not use the creator's configuration.
+3. Copy `ConfigExamples/VisionLensEnvironment.example.plist` to `.private/SourceReviewEnvironment.plist`. Set `ApprovedProjectID` to your project ID, `SourceReviewApproved` and `ConnectionApproved` to true. To enable deliberate cloud checks during the judging window, set `CloudImageRequestsApproved` and `JudgingAccessApproved` to true, `CloudAccessMode` to `judging`, `MaximumImageRequests` to `0`, `GeminiModel` to `gemini-3.5-flash-lite`, and `JudgingAccessExpiresAt` to `2026-12-16T22:00:00Z`. This does not send an image automatically; each send still needs the preview and explicit tap. Free-service availability and limits apply. Leave cloud approval false if you only want local functions.
+4. Replace the team/bundle placeholders below. Build using your signed-in Xcode account:
+
+~~~sh
+xcodebuild -project VisionLens.xcodeproj -scheme VisionLens -configuration Debug \
+  -destination 'generic/platform=iOS' -derivedDataPath .build/SourceReview \
+  -clonedSourcePackagesDirPath .build/SourcePackages \
+  -disableAutomaticPackageResolution -skipPackageUpdates \
+  VISIONLENS_BUILD_PROFILE=source-review \
+  VISIONLENS_REVIEW_SWIFT_FLAG=VISIONLENS_SOURCE_REVIEW \
+  CODE_SIGN_ENTITLEMENTS= DEVELOPMENT_TEAM=YOUR_TEAM_ID \
+  PRODUCT_BUNDLE_IDENTIFIER=YOUR_BUNDLE_ID -allowProvisioningUpdates build
+xcrun devicectl device install app --device YOUR_DEVICE_ID \
+  .build/SourceReview/Build/Products/Debug-iphoneos/VisionLens.app
+~~~
+
+5. Follow [Firebase's debug-provider setup](https://firebase.google.com/docs/app-check/ios/debug-provider) to obtain the locally generated token from your Xcode console and register it in **your project's** App Check settings. Firebase initialization is lazy: opening the camera alone does not initialize it; use Describe with a local candidate to initialize the local session. Keep debug tokens/builds private. Do not paste tokens into this repository, a submission form or testing instructions. Do not disable server enforcement.
+6. Run the testing sequence in `Docs/SUBMISSION-DRAFT-EN.md`. No new registration or token exchange against the creator's Firebase project has been performed for this source-review route.
+
+Both the dedicated profile and compilation flag are required. The copy phase also requires a real boolean `SourceReviewApproved=true`, Debug configuration and an empty `CODE_SIGN_ENTITLEMENTS`. The compiler rejects the review flag in Release. The flag is scoped to the app target so SwiftPM keeps its required package definitions. Do not override `SWIFT_ACTIVE_COMPILATION_CONDITIONS` globally.
+
+Twelve dummy-configuration cases exercise these gates and the retained filming/judging/default profiles:
+
+~~~sh
+python3.11 Tests/BuildProfileChecks.py
+~~~
 
 ## Verification and retained work
 
