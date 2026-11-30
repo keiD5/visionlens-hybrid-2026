@@ -1,6 +1,6 @@
-# Third-party components — publication review draft
+# Third-party components
 
-License inventory for the approved full app-source AGPL route. Actual publication and judging distribution remain pending final authorization.
+License inventory for the approved full app-source AGPL route. The source is public at [keiD5/visionlens-hybrid-2026](https://github.com/keiD5/visionlens-hybrid-2026). No judging binary has been publicly distributed.
 
 | Component | Evidence | Follow-up |
 |---|---|---|
@@ -13,7 +13,7 @@ License inventory for the approved full app-source AGPL route. Actual publicatio
 
 Sources: [Ultralytics licensing](https://www.ultralytics.com/license), [Firebase license](https://github.com/firebase/firebase-ios-sdk/blob/12.13.0/LICENSE), [GNU AGPLv3](https://www.gnu.org/licenses/agpl-3.0.html).
 
-A separately named demo using the same weights still needs compatible rights. The selected route is the existing VisionLens candidate. The owner approved the app's full-source AGPL route and the reviewed publication scope. The root LICENSE now contains the adopted AGPL version 3 text for the application source. No repository or build has been publicly released by this work.
+A separately named demo using the same weights still needs compatible rights. The selected route is the existing VisionLens candidate. The owner approved the app's full-source AGPL route and the reviewed publication scope. The root LICENSE now contains the adopted AGPL version 3 text for the application source. Application-source publication is complete; no build has been publicly released by this work.
 
 ## Pinned dependency notice review
 
@@ -21,4 +21,4 @@ The inventory in ThirdPartyLicenses/INVENTORY.json records versions and license 
 
 Preserve the upstream licenses under their own terms. The app license does not relicense those components or the Apple system model. Scripts/prepare-firebase-sdk.py documents and applies a hash-checked one-line Swift.Error qualification to the pinned Firebase SDK for Xcode 27; the SDK inference behavior is retained.
 
-The model's official checkpoint origin and export match were checked. Preferred reproduction materials include the original checkpoint, exporter, class prompts, prompt embeddings and pinned tool versions. The owner answered the app-code publication-rights and source-license question with approval to proceed; third-party ownership is not claimed. Final public release still requires authorization of that action and the actual repository target.
+The model's official checkpoint origin and export match were checked. Preferred reproduction materials include the original checkpoint, exporter, class prompts, prompt embeddings and pinned tool versions. The owner answered the app-code publication-rights and source-license question with approval to proceed; third-party ownership is not claimed. The source repository is linked above; this does not authorize or complete any binary release.

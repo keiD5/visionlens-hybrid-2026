@@ -2,7 +2,7 @@
 
 VisionLens keeps the camera useful offline. A bundled detector draws boxes and candidate names. For an object it misses or misnames, the user freezes one frame, selects an object crop or the full frame, and explicitly confirms one online check.
 
-**Contest candidate; judging access and the final demonstration remain in preparation.** The owner confirmed stable pencil boxes/labels and an on-device summary, including airplane mode with Wi-Fi off. Manual online checks identified a pencil, a car key with changing local names, and a blank sticky note pad with a wrong local category. These are observations from one session, not an accuracy benchmark. Repeated/cold-start checks, sustained use, final source/video publication and working judging access remain pending. App Store launch is outside this contest preparation; TestFlight is one possible access method, not a required contest step.
+**Contest candidate; judging access and the final demonstration remain in preparation.** The owner confirmed stable pencil boxes/labels and an on-device summary, including airplane mode with Wi-Fi off. Manual online checks identified a pencil, a car key with changing local names, and a blank sticky note pad with a wrong local category. These are observations from one session, not an accuracy benchmark. Repeated/cold-start checks, sustained use, the final video and working judging access remain pending. Source is available at [keiD5/visionlens-hybrid-2026](https://github.com/keiD5/visionlens-hybrid-2026). App Store launch is outside this contest preparation; TestFlight is one possible access method, not a required contest step.
 
 ## Three separate paths
 

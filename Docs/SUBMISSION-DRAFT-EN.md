@@ -20,9 +20,9 @@ Application source license: AGPL-3.0-only, with third-party licenses and notices
 - Apple Foundation Models through Firebase: user-provided physical result screen shows ‘Center: possibly pencil’. The Release code awaits the system-only Firebase session and validates candidate IDs before rendering. This is manual UI runtime evidence, not a raw model/API trace or proof of image re-identification.
 - Protected request path: a real Gemini result succeeded with App Check enforced before and after, using the signed App Attest configuration. Raw token exchange was not collected.
 - Real manual comparisons: the pencil online result names the object and describes its visible details; the owner reports that online AI identified a car key that local detection could not adequately identify. The owner specified changing local labels for the car key and a wrong local category for a blank Post-it, which online AI identified as a sticky note pad. These are single-session manual observations, not an accuracy benchmark. Towel/pencil-holder tests were not performed.
-- Public licensed source, public YouTube video, working judging access: pending.
+- Public licensed source: [keiD5/visionlens-hybrid-2026](https://github.com/keiD5/visionlens-hybrid-2026). Public YouTube video and working judging access: pending.
 
-Candidate 0.5.0(8) adds the approved one-request filming top-up and a separate free-tier judging-access window ending December 17, 2026 at 07:00 KST. All 29 offline checks and nine synthetic UI scenarios per device size passed. Filming and judging packages share the same application code but use different private access policies. The owner confirmed the build-7 live/allowance/return flow. Build 8 adds bundled license notices with unchanged Swift code. Final physical filming, source/video publication and working judging access remain pending; earlier object observations remain attributed to builds 4/5.
+Candidate 0.5.0(8) adds the approved one-request filming top-up and a separate free-tier judging-access window ending December 17, 2026 at 07:00 KST. All 29 offline checks and nine synthetic UI scenarios per device size passed. Filming and judging packages share the same application code but use different private access policies. The owner confirmed the build-7 live/allowance/return flow. Build 8 adds bundled license notices with unchanged Swift code. Final physical filming, video publication and working judging access remain pending; earlier object observations remain attributed to builds 4/5.
 
 ## Judging focus
 
@@ -50,7 +50,7 @@ Do not replace any of these with a simulator fixture or mock.
 | 2:00–2:25 | Actual Gemini result separately | “The online check does not rewrite the local boxes. It can be uncertain.” |
 | 2:25–2:40 | Return to camera; real limitations | “Offline detection and a deliberate online second look, with the user in control.” |
 
-Record working features only. YouTube publication, source publication, and submission require separate approval.
+Record working features only. Source publication is complete. YouTube publication and contest submission remain separate final actions.
 
 ## Spoken English draft — target 2 minutes 30 seconds
 
@@ -110,7 +110,7 @@ Hybrid AI needs a clear handoff that people can understand: what the local detec
 
 **Next steps**
 
-Measure repeated recognition and label stability under varied distance and lighting, complete sustained-use and accessibility checks, and evaluate category coverage before changing the detector. Finish the licensed source release, real English demonstration and functioning judging access before submission.
+Measure repeated recognition and label stability under varied distance and lighting, complete sustained-use and accessibility checks, and evaluate category coverage before changing the detector. Complete the real English demonstration and functioning judging access before submission; the licensed source is publicly available.
 
 **Built with:** Swift, UIKit, SwiftUI, AVFoundation, Vision, Core ML, Ultralytics YOLOe, Firebase AI Logic, Apple Foundation Models, Gemini, Firebase App Check, App Attest, Xcode, XCTest.
 
