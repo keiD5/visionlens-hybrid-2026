@@ -1,6 +1,6 @@
 # VisionLens — submission notes and testing
 
-Public source-review notes. The Devpost entry remains a draft; video publication and final submission are pending.
+Public source-review notes. The [Devpost entry](https://devpost.com/software/visionlens) was submitted on November 30, 2026. The [two-minute English video](https://youtu.be/o-qWYeicFyk) is public.
 
 ## Description
 
@@ -20,9 +20,9 @@ Application source license: AGPL-3.0-only, with third-party licenses and notices
 - Apple Foundation Models through Firebase: user-provided physical result screen shows ‘Center: possibly pencil’. The Release code awaits the system-only Firebase session and validates candidate IDs before rendering. This is manual UI runtime evidence, not a raw model/API trace or proof of image re-identification.
 - Protected request path: a real Gemini result succeeded with App Check enforced before and after, using the signed App Attest configuration. Raw token exchange was not collected.
 - Real manual comparisons: the pencil online result names the object and describes its visible details; the owner reports that online AI identified a car key that local detection could not adequately identify. The owner specified changing local labels for the car key and a wrong local category for a blank Post-it, which online AI identified as a sticky note pad. These are single-session manual observations, not an accuracy benchmark. Towel/pencil-holder tests were not performed.
-- Public licensed source: [keiD5/visionlens-hybrid-2026](https://github.com/keiD5/visionlens-hybrid-2026). Public YouTube video and working judging access: pending.
+- Public licensed source: [keiD5/visionlens-hybrid-2026](https://github.com/keiD5/visionlens-hybrid-2026). [Public video](https://youtu.be/o-qWYeicFyk) and [submitted entry](https://devpost.com/software/visionlens) are available. The source-review build compiles; another-account runtime remains unverified.
 
-Candidate 0.5.0(8) adds the approved one-request filming top-up and a separate free-tier judging-access window ending December 17, 2026 at 07:00 KST. All 29 offline checks and nine synthetic UI scenarios per device size passed. Filming and judging packages share the same application code but use different private access policies. The owner confirmed the build-7 live/allowance/return flow. Build 8 adds bundled license notices with unchanged Swift code. Final physical filming, video publication and working judging access remain pending; earlier object observations remain attributed to builds 4/5.
+Candidate 0.5.0(8) adds the approved one-request filming top-up and a separate free-tier judging-access window ending December 17, 2026 at 07:00 KST. All 29 offline checks and nine synthetic UI scenarios per device size passed. Filming and judging packages share the same application code but use different private access policies. The owner confirmed the build-7 live/allowance/return flow. Build 8 adds bundled license notices with unchanged Swift code. Fresh physical-camera filming and another-account runtime remain unverified. The disclosed Simulator video is public and the entry is submitted; earlier object observations remain attributed to builds 4/5.
 
 ## Judging focus
 
@@ -50,7 +50,7 @@ Do not replace any of these with a simulator fixture or mock.
 | 2:00–2:25 | Actual Gemini result separately | “The online check does not rewrite the local boxes. It can be uncertain.” |
 | 2:25–2:40 | Return to camera; real limitations | “Offline detection and a deliberate online second look, with the user in control.” |
 
-Record working features only. Source publication is complete. YouTube publication and contest submission remain separate final actions.
+This earlier plan is separate from the selected Simulator video. Public source, the published video and the submitted entry are linked above.
 
 ## Earlier spoken draft — not the selected video
 
@@ -70,13 +70,13 @@ After the check, I return to a new camera frame. The app prevents an accidental 
 
 VisionLens makes local detection useful, makes its limits visible, and leaves the decision to ask online AI with the user.”
 
-## Selected demonstration and remaining gates
+## Selected demonstration and limits
 
-The selected local candidate is a reviewed 120-second video with English onscreen text. It records actual Simulator review interactions and bundled Core ML inference on a labeled AI-generated photograph. Both AI actions are disabled in that walkthrough, and part of the recorded interaction is slowed for readability. The video separates earlier owner-reported physical checks from the generated-input walkthrough. It contains no newly recorded physical-camera, Gemini or Foundation Models response. Its extra generated-input harness/image files are not included in this published checkout.
+The selected demonstration is a reviewed 120-second video with English onscreen text and a published English subtitle track. It records actual Simulator review interactions and bundled Core ML inference on a labeled AI-generated photograph. Both AI actions are disabled in that walkthrough, and part of the recorded interaction is slowed for readability. The video separates earlier owner-reported physical checks from the generated-input walkthrough. It contains no newly recorded physical-camera, Gemini or Foundation Models response. Its extra generated-input harness/image files are not included in this published checkout.
 
 Do not use Device Hub View Screen for live-camera filming because it conflicts with sensor access. Plan direct iPhone screen recording instead. The original three-object cloud trial is complete. One additional ordinary-object image was approved for filming. The subsequent device read found all four allowances used; the last result is awaiting owner confirmation. Preserve the counter and do not send another image or retry a dispatched failure without a new bounded approval. Device Hub View Screen must stay off.
 
-Public YouTube publication and final Devpost submission remain pending. The older filming storyboard and spoken draft above are retained as plans, not descriptions of footage in the selected video. Another-account source installation/runtime remains unverified. No new real-image request or external test-build distribution has been performed for this video.
+The video is public on YouTube and the Devpost entry is submitted. The older filming storyboard and spoken draft above are retained as plans, not descriptions of footage in the selected video. Another-account source installation/runtime remains unverified. No new real-image request or external test-build distribution was performed for this video.
 
 ## Submission fields — editable draft
 
@@ -110,7 +110,7 @@ Hybrid AI needs a clear handoff that people can understand: what the local detec
 
 **Next steps**
 
-Measure repeated recognition and label stability under varied distance and lighting, complete sustained-use and accessibility checks, and evaluate category coverage before changing the detector. Publish the reviewed, disclosed English video and complete the entry. The licensed source is publicly available; another-account source installation/runtime remains unverified.
+Measure repeated recognition and label stability under varied distance and lighting, complete sustained-use and accessibility checks, and evaluate category coverage before changing the detector. The licensed source and disclosed English video are public; another-account source installation/runtime remains unverified.
 
 **Built with:** Swift, UIKit, SwiftUI, AVFoundation, Vision, Core ML, Ultralytics YOLOe, Firebase AI Logic, Apple Foundation Models, Gemini, Firebase App Check, App Attest, Xcode, XCTest.
 

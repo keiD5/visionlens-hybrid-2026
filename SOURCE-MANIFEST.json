@@ -11,8 +11,8 @@
   },
   {
     "path": "Docs/SUBMISSION-DRAFT-EN.md",
-    "bytes": 14950,
-    "sha256": "d82a03447d3a4387e7061e4a825db265215f68d1b606d4fe093ae3e2724afb7c"
+    "bytes": 15206,
+    "sha256": "36d1811c822d160215101f7eced8f09d02b34962e0fb430c739923ea20fa5715"
   },
   {
     "path": "Docs/THIRD-PARTY-NOTICES.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "Docs/VERIFICATION.md",
-    "bytes": 8635,
-    "sha256": "6fa189dabf7439d290d05e0addefcb630247545e4f70ad821b4f3ca61f662359"
+    "bytes": 8896,
+    "sha256": "e143bb9b50ddf9657afbc57daa42608a46f79e8d7d3dd6334cc57c4b6c48558a"
   },
   {
     "path": "LICENSE",
@@ -56,8 +56,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 14952,
-    "sha256": "2ed72e5ce48268e1e653901844dab7b2eb9e14cc4ce4b8ae9b7d250e7ff4396e"
+    "bytes": 14940,
+    "sha256": "7d2444c7dd6e5c178815f0b62f0f0636f4296ac565c7f740315277da896cab8f"
   },
   {
     "path": "Scripts/copy-firebase-config.py",

@@ -1,14 +1,14 @@
-# VisionLens — iOS submission candidate
+# VisionLens — iOS #BuildHybridAI 2026 submission
 
 VisionLens keeps the camera useful offline. A bundled detector draws boxes and candidate names. For an object it misses or misnames, the user freezes one frame, selects an object crop or the full frame, and explicitly confirms one online check.
 
-**Contest candidate; public video and final submission are pending.** The owner confirmed stable pencil boxes/labels and an on-device summary, including airplane mode with Wi-Fi off. Manual online checks identified a pencil, a car key with changing local names, and a blank sticky note pad with a wrong local category. These are individual observations, not an accuracy benchmark. The source-review build compiles; another-account installation/runtime, repeated/cold-start checks and sustained use remain unverified. Source is available at [keiD5/visionlens-hybrid-2026](https://github.com/keiD5/visionlens-hybrid-2026). App Store launch is outside this contest preparation.
+**Submitted on November 30, 2026:** [Devpost entry](https://devpost.com/software/visionlens) · [Two-minute English demonstration](https://youtu.be/o-qWYeicFyk). The owner confirmed stable pencil boxes/labels and an on-device summary, including airplane mode with Wi-Fi off. Manual online checks identified a pencil, a car key with changing local names, and a blank sticky note pad with a wrong local category. These are individual observations, not an accuracy benchmark. The source-review build compiles; another-account installation/runtime, repeated/cold-start checks and sustained use remain unverified. App Store launch is outside this contest preparation.
 
 ## Existing project and competition-period work
 
 The owner gives October 25, 2026 as the development start date. VisionLens is entered as an existing project. The retained baseline includes the camera pipeline, bundled Core ML detector and category set, local boxes, and an early single-frame review prototype. Work on November 23–30 adds real Firebase AI Logic sessions for Apple Foundation Models and Gemini, App Check, validated output handling, explicit one-image send/cancel gates, English/Korean review screens, review-state recovery, reproducible checks, and an opt-in source-review Debug profile. Third-party model/software ownership is not claimed.
 
-A reviewed two-minute English video candidate shows recorded iOS Simulator interactions and actual bundled Core ML inference on a labeled AI-generated photograph. Both AI actions are disabled for that walkthrough. Earlier owner-reported physical checks are described separately; the video does not show new Gemini or Foundation Models responses. Its extra generated-input Simulator harness and image files are not part of this published checkout. The working physical-camera application and real Firebase runtime code are included here.
+The public two-minute English video shows recorded iOS Simulator interactions and actual bundled Core ML inference on a labeled AI-generated photograph. Both AI actions are disabled for that walkthrough. Earlier owner-reported physical checks are described separately; the video does not show new Gemini or Foundation Models responses. Its extra generated-input Simulator harness and image files are not part of this published checkout. The working physical-camera application and real Firebase runtime code are included here.
 
 ## Three separate paths
 
